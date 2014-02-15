@@ -1,7 +1,3 @@
-
-    
-Fix for OS X Mavericks (10.9) compilation and build errors
-------------
 Starting from Mac OSX 10.9 (Mavericks) the default C++ standard library changed to `libc++` (the LLVM library).
 This switch has caused (and still causes) a lot of issues because the new library is more stringent on non-standard C++.
 For example Orocos KDL uses non-standard C++ in the `TreeNode` class thus it is not possible to build it with `libc++` (see [related Github issue](https://github.com/orocos/orocos_kinematics_dynamics/pull/4)).
