@@ -3,7 +3,9 @@ This switch has caused (and still causes) a lot of issues because the new librar
 For example Orocos KDL uses non-standard C++ in the `TreeNode` class thus it is not possible to build it with `libc++` (see [related Github issue](https://github.com/orocos/orocos_kinematics_dynamics/pull/4)).
 
 You can (and must) build KDL by explicitly specify the old GNU C++ library.
-You can do this by toggling the advanced CCMake configuration (`t` key) and by adding in both `CMAKE_CXX_FLAGS` and `CMAKE_EXE_LINKER_FLAGS` the following string: `-stdlib=libstdc++`.
+You can do this by adding to `CMAKE_CXX_FLAGS` and `CMAKE_EXE_LINKER_FLAGS` the following string: `-stdlib=libstdc++`.
+
+**Currently** if you generate an Xcode project or if you generate a Unix Makefile under OS X the above fix is done automatically for you.
 
 One issue still remains. It is not clear if two applications can link (shared linking, not static linking) at the same time the GNU and LLVM C++ library. For sure Homebrew does not allow it.
 You can check which shared libraries an application (or another shared library) links by issuing the following commands:
