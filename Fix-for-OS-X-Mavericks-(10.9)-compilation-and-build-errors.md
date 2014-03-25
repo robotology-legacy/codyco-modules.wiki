@@ -1,8 +1,6 @@
 ## Update
 Orocos KDL has been updated to correctly support `libc++`. KDL_Codyco is being updated to correctly handle the new Orocos KDL version.
 
-A new issue has arose with Xcode 5.1/Clang 5.1. The simulink library can be compiled only under `c++11` and `libc++`, so until proper testing it is strongly **advised** to **not** update to Clang 5.1
-
 
 ### Original page
 Starting from Mac OSX 10.9 (Mavericks) the default C++ standard library changed to `libc++` (the LLVM library).
