@@ -1,6 +1,4 @@
-## Update
-Orocos KDL has been updated to correctly support `libc++`. KDL_Codyco is being updated to correctly handle the new Orocos KDL version.
-
+# All the issues on Mavericks should have been resolved.
 
 ### Original page
 Starting from Mac OSX 10.9 (Mavericks) the default C++ standard library changed to `libc++` (the LLVM library).
