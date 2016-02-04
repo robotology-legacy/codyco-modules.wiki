@@ -15,4 +15,7 @@ In PC104
 
 Now you're good to go and can proceed to start the `robotInterface`
 
+# Reverting to the previous firmware
+It may happen that the custom build may interfere with the rest of the boards. If the firmware on the feet does not load, then sequentially, some others won't either. If you then want to revert to the previous version, this will bw `icub-firmware-build/EMS/bin/applications/ems.hex` 
+
 The procedure is currently very cumbersome but this is seen by the firmware team as a temporary solution, on one hand because the feet boards should in the future contain also a gyroscope, on the other, because we still need to have something solid that we are actually using before introducing permanently these changes. An option that I suggested to Mr. Accame was to enable these options on the firmware from configuration file. He will look into this option after making some changes to the code and I will try to remind him, so that he doesn't have to compile a version for us everytime the firmware changes. 
