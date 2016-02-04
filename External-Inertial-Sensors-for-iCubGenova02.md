@@ -21,9 +21,9 @@ It may happen that the custom build may interfere with the rest of the boards. I
 The procedure is currently very cumbersome but this is seen by the firmware team as a temporary solution, on one hand because the feet boards should in the future contain also a gyroscope, on the other, because we still need to have something solid that we are actually using before introducing permanently these changes. An option that I suggested to Mr. Accame was to enable these options on the firmware from configuration file. He will look into this option after making some changes to the code and I will try to remind him, so that he doesn't have to compile a version for us every time the firmware changes. 
 
 ## Additional info regarding inertial sensors
-Distributed Inertial Sensing wiki: http://wiki.icub.org/wiki/Distributed_Inertial_sensing.
+- Distributed Inertial Sensing wiki: http://wiki.icub.org/wiki/Distributed_Inertial_sensing.
 
-- Inertial MTB yarp port structure: 
+- The data found on ports like `icub/right_leg/inertialMTB` contains a series of data packages with the following structure: 
 
 ```text
 a = (n  6.0  (a1  b1 t1 x1 y1 x1)   .... (an  bn tn xn yn xn))
