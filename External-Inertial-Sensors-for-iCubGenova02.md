@@ -20,6 +20,10 @@ It may happen that the custom build may interfere with the rest of the boards. I
 
 The procedure is currently very cumbersome but this is seen by the firmware team as a temporary solution, on one hand because the feet boards should in the future contain also a gyroscope, on the other, because we still need to have something solid that we are actually using before introducing permanently these changes. An option that I suggested to Mr. Accame was to enable these options on the firmware from configuration file. He will look into this option after making some changes to the code and I will try to remind him, so that he doesn't have to compile a version for us every time the firmware changes. 
 
+## Physical Installation
+iCub's palm board is attached to foot as shown in the following picture:
+![](https://lh3.googleusercontent.com/xu0idInKX6D-k8X1RI-5T5Br5IxTtnxg8fNbTaXO8KTFDlQwVnd2InYBH-wLyF0YyooUrEvWQZVV-BZteGZzsqsDQDMzD4GJyz8KSJyFRtuJ02F_RBtwDZ3kJ5HNKbCivk8fRHl_5vRCpz0bQSRGFmm9qpwmxbLxsiEedSRaRlwW_oYuT4AFQYeDPOdV3HYlKPlTJHMXAbST4O-lSHDElolCOaDyBxC1-cywVyc2K3HkA6D4gQfWhKud8zwEg6TC__4EiBnmjAXr824c_nAQadAN_B1Ysbh87E_PoJTA35do5QR02lCTemlubySjE9B_CFtzAPqdktKtqQf-3Ff6pt8qw-88HHxOHNvKKc8_UO8b5jwHwG-KrzzQVNbgNAfSvnisBGBGLIxASIwCFrEqTDz3bznvEArPSTw_2aFqYOqJZbvWWmBzY3yGS-XZsLkOHBjIawqe-gV_ut2h-cPXiu9xJ6Yw8zgL-myFhBK_oNTb1C1duptjAn46ciB4pcylz05x6nAkfj310wB9lWgvt8bA83McsUZL-eRTgziWtc4U_YXJ11ecF-2ece0CKKnYlSxWuA=w2508-h1410-no)
+
 ## Additional info regarding inertial sensors
 - Distributed Inertial Sensing wiki: http://wiki.icub.org/wiki/Distributed_Inertial_sensing.
 
