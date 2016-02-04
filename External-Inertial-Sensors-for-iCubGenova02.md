@@ -77,8 +77,8 @@ typedef enum
 } eOas_inertial_position_t;
 ```
 
-## Using the XSens Yarp pluging for an XSens attached to the USB port
-It was pointed out to me that I could use the *XSens plugin* in YARP when attaching a single `xsens` IMU to my laptop. It is as simple as adding to my `quaternionEKF` application the following module:
+## Using the XSens Yarp plugin
+The *XSens plugin* in YARP can be used when attaching a single `XSens` IMU to your computer. It is as simple as adding to your yarp application the following module:
 
 ```bash
 yarpdev --device inertial --subdevice xsensmtx --name /externalxsens/data:o
@@ -86,7 +86,6 @@ yarpdev --device inertial --subdevice xsensmtx --name /externalxsens/data:o
 Where:
   * `inertial` is the C++ class yarp::dev::ServerInertial, a network wrapper.
   * `xsensmtx` is the compiled driver (library `xsensmtx.so`) which can be found `$ICUB_DIR/lib/iCub/xsensmtx.so` when enabled at compilation time through the flag `ENABLE_icubmod_xsensmtx`
-
 
 Next, you will find a port called `/externalxsens/data:o` with a similar output to that of `/inertial` when using the real robot. 
 
