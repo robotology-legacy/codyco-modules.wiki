@@ -36,6 +36,7 @@ Another important detail is in the wiring of the cables. This is the standard pa
 a = (n  6.0  (a1  b1 t1 x1 y1 x1)   .... (an  bn tn xn yn xn))
 ai = pos of sensor ... see enum type
 bi = accel (1) or gyro (2)
+tn = time stamp.
 ```
 - Typedef enum as sent by Marco Accame: 
 
