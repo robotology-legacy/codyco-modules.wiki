@@ -4,7 +4,7 @@
 * [External inertial sensors on iCubGenova02](https://github.com/robotology/codyco-modules/wiki/Miscellaneous-Information-on-Inertial-Sensing#external-inertial-sensors-for-icubgenova02)
   * [Reverting to previous firmware](https://github.com/robotology/codyco-modules/wiki/Miscellaneous-Information-on-Inertial-Sensing#reverting-to-the-previous-firmware)
   * [Physical Installation](https://github.com/robotology/codyco-modules/wiki/Miscellaneous-Information-on-Inertial-Sensing#physical-installation)
-* [References](https://github.com/robotology/codyco-modules/wiki/Miscellaneous-Information-on-Inertial-Sensing/_edit#references)
+* [References](https://github.com/robotology/codyco-modules/wiki/Miscellaneous-Information-on-Inertial-Sensing#references)
 
 ---
 
