@@ -1,7 +1,19 @@
-# Additional info regarding inertial sensors
-- Distributed Inertial Sensing wiki: http://wiki.icub.org/wiki/Distributed_Inertial_sensing.
+# Index
+* [General info](https://github.com/robotology/codyco-modules/wiki/Miscellaneous-Information-on-Inertial-Sensing#additional-info-regarding-inertial-sensors)
+  * [Using the XSens externally](https://github.com/robotology/codyco-modules/wiki/Miscellaneous-Information-on-Inertial-Sensing#using-the-xsens-yarp-plugin)
+* [External inertial sensors on iCubGenova02](https://github.com/robotology/codyco-modules/wiki/Miscellaneous-Information-on-Inertial-Sensing#external-inertial-sensors-for-icubgenova02)
+  * [Reverting to previous firmware](https://github.com/robotology/codyco-modules/wiki/Miscellaneous-Information-on-Inertial-Sensing#reverting-to-the-previous-firmware)
+  * [Physical Installation](https://github.com/robotology/codyco-modules/wiki/Miscellaneous-Information-on-Inertial-Sensing#physical-installation)
+* [References](https://github.com/robotology/codyco-modules/wiki/Miscellaneous-Information-on-Inertial-Sensing/_edit#references)
 
-- The data found on ports like `icub/right_leg/inertialMTB` contains a series of data packages with the following structure: 
+---
+
+# Additional info regarding inertial sensors
+### Distributed Inertial Sensing wiki: 
+More specific information about the hardware and installation of the distributed inertial sensors found in iCubGenova02 and other robots can be found in the following wiki:
+http://wiki.icub.org/wiki/Distributed_Inertial_sensing.
+### Understanding inertial ports data
+The data found on ports like `icub/right_leg/inertialMTB` contains a series of data packages with the following structure: 
 
 ```text
 a = (n  6.0  (a1  b1 t1 x1 y1 x1)   .... (an  bn tn xn yn xn))
@@ -56,7 +68,9 @@ typedef enum
 } eOas_inertial_position_t;
 ```
 
-## Using the XSens Yarp plugin
+---
+
+# Using the XSens Yarp plugin
 The *XSens plugin* in YARP can be used when attaching a single `XSens` IMU to your computer. It is as simple as adding to your yarp application the following module:
 
 ```bash
@@ -75,6 +89,7 @@ The output consists in 12 double, organized as follows:
 * angular speed (3): deg/s
 * magnetic field (3): arbitrary units
 
+---
 
 # External Inertial Sensors for iCubGenova02
 The temporary solution that has been found to be able to have a gyroscope somewhere in the foot along with an accelerometer, was to use a skin palm of the iCub and attach it on top of the F/T sensor of the right foot. The way how this works is by attaching this palm to one of the boards of the foot (There are currently two present with their own accelerometers that we are **not** using in this particular firmware mod). The ethernet robot has some differences with respect to the black robot as to how to add new hardware, mainly due to some intermediate element between the new sensor that you connect and the ethernet network. Marco Accame was kind enough to help me handle this issue, by compiling a specific version of the firmware that enables the streaming of the palm sensors (acc + gyro) to the ethernet. This means, however, that if a new firmware is loaded on the boards of the feet (or the whole robot), you must make sure that it's merged in the new firmware, and then load it manually. Let me describe how and where you can do this.
@@ -106,7 +121,9 @@ iCub's palm board is attached to foot as shown in the following picture:
 Another important detail is in the wiring of the cables. This is the standard palm board that we are attaching to the MTB board: 
 ![](https://lh3.googleusercontent.com/bPa_arLFxjA46ZRPUVg9orQtrQBs7hsccPauIVhd1gSbxTQljbSgMKvq3oinOEIVt6TW8HFjgfrWNZUQdecNHUS-TduMfXJonDbqVZyj3IDEgtGwN1Y8zkDjJaGvqdImAbY7OrPL7BkXkagJBR7vzWCwL91xtQIT3sfAiFsf6kLKktzLvP-bUcT1rQ7on4iqe8CDTP0z8_3JvtjHReD0fE2SfG-Gnqg8H3Km6ZjrhfpBzMFG6IlnsXDlGg_mksS-hb4R9zXEAMdpOIYpYia7b5dHSXeABY5QL-9RQgOSC9c6SW__3XNCgl9LbuO0HPpTKj7rKBVneq5EQ1DhBAA7UbkvoYkpDcG3PjMqBmVE8RAHBR3B0hiNgEDjpLwoe5V1pidD7hyu2F3Z8pNf8MIO_WJ3O8CuwPPd4mdxCi79ZDDiDU3_4Bai19npYR8yH7M08bl4PgaTMFK8uf2OQJ414tBZpOtWrJ8Qb8hSM_PK8o-0WaoYxqz8kQVTYTFq7I43jm8IjqfFJQm7gGwCOyFowy4TuHTvMRKdEnfs3rlAGtsTGyADeyzSr_QEZPZpDoE7USJ7PQ=w2480-h1214-no)
 
-References: 
+---
+
+# References: 
 
  1. [Server Inertial C++ source code](https://github.com/robotology/yarp/blob/5b0f8a4bfe22ba5bab1696b21438def6c92f21cd/src/libYARP_dev/src/modules/ServerInertial/ServerInertial.cpp#L233)
  2. [Yarp devices](http://people.csail.mit.edu/paulfitz/vvv/html/note_devices.html)
