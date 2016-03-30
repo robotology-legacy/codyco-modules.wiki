@@ -8,7 +8,7 @@
 
 ---
 
-# Additional info regarding inertial sensors
+# General info regarding inertial sensors
 ### Distributed Inertial Sensing wiki: 
 More specific information about the hardware and installation of the distributed inertial sensors found in iCubGenova02 and other robots can be found in the following wiki:
 http://wiki.icub.org/wiki/Distributed_Inertial_sensing.
