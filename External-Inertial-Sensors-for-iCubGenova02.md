@@ -97,8 +97,17 @@ Where:
 
 Next, you will find a port called `/externalxsens/data:o` with a similar output to that of `/inertial` when using the real robot. 
 
+The format of the data provided through this port is as follows [4]:
+The output consists in 12 double, organized as follows:
+* Euler angles (3): deg
+* linear acceleration [3]: m/s^2
+* angular speed (3): deg/s (* see note1)
+* magnetic field (3): arbitrary units
+
+
 References: 
 
- 1.[Server Inertial C++ source code](https://github.com/robotology/yarp/blob/5b0f8a4bfe22ba5bab1696b21438def6c92f21cd/src/libYARP_dev/src/modules/ServerInertial/ServerInertial.cpp#L233)
+ 1. [Server Inertial C++ source code](https://github.com/robotology/yarp/blob/5b0f8a4bfe22ba5bab1696b21438def6c92f21cd/src/libYARP_dev/src/modules/ServerInertial/ServerInertial.cpp#L233)
  2. [Yarp devices](http://people.csail.mit.edu/paulfitz/vvv/html/note_devices.html)
  3. [Documentation on class `yarp::dev::ServerInertial`](http://wiki.icub.org/yarpdoc/classyarp_1_1dev_1_1ServerInertial.html#a699dac877ee2fca256025891fd9876a8)
+ 4. [MTX Inertial Sensor Output](http://wiki.icub.org/wiki/Inertial_Sensor)
