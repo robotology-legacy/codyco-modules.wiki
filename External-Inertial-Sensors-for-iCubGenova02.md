@@ -100,7 +100,7 @@ Next, you will find a port called `/externalxsens/data:o` with a similar output 
 The format of the data provided through this port is as follows [4]:
 The output consists in 12 double, organized as follows:
 * Euler angles (3): deg
-* linear acceleration [3]: m/s^2
+* linear acceleration (3): m/s^2
 * angular speed (3): deg/s
 * magnetic field (3): arbitrary units
 
